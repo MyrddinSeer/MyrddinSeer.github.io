@@ -502,3 +502,6 @@ dl.glossary dt { font-weight: 700; color: var(--color-accent); margin-top: 0.8re
 .icon { background: rgba(255, 244, 228, 0.16); border-radius: 0.5rem; padding: 0.15rem; }
 .icon--none { background: none; padding: 0; }
 .chip__icon { background: none; padding: 0; }
+/* Discord section — muted labels until Privacy and Terms are cleared */
+.discord-links { margin-top: 0.15rem; }
+.coming-soon { color: var(--color-muted); }
