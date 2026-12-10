@@ -32,7 +32,7 @@
       <article class="policy prose">
         <header>
           <h1>Ozzie Battler Privacy Policy</h1>
-          <p class="meta">Effective date: 16 November 2026<br>Last updated: 16 November 2026</p>
+          <p class="meta">Effective date: 16 November 2026<br>Last updated: 10 December 2026</p>
         </header>
 
         <p>This policy explains how Neutro B handles information in the Android game <strong>Ozzie Battler</strong> (package name <code>com.neutrob.ozziebattler</code>). It is written in plain English, with the Australian Privacy Principles in mind. It is not legal advice.</p>
@@ -45,29 +45,31 @@
         </ul>
 
         <h2>2. What this app collects</h2>
-        <p><strong>The app does not collect personal information from you, and it does not send game data to us or to anyone else.</strong></p>
+        <p><strong>The app does not collect personal information from you, and it does not send game data to us, to any cloud server, or to third parties.</strong></p>
         <p>At the date of this policy, Ozzie Battler has:</p>
         <ul>
           <li>no advertisements</li>
           <li>no in-app purchases</li>
           <li>no user accounts or sign-in</li>
-          <li>no in-game chat or online play</li>
+          <li>no in-game chat or internet multiplayer (only optional Local PVP over the same Wi-Fi network or phone hotspot)</li>
           <li>no analytics, advertising, crash-reporting, or Google Play Games software in the app</li>
         </ul>
-        <p>We do not sell personal information. We do not share game data with third parties, because the app does not send that data off the device.</p>
+        <p>We do not sell personal information or share game data with third parties. Outside of optional Local PVP between devices on the same Wi-Fi network or phone hotspot (described below), game data stays on your device.</p>
 
-        <h2>3. What stays on your device</h2>
-        <p>The game stores progress and preferences only in the app’s private storage on your device. This data does not leave the device through the app. It may include:</p>
+        <h2>3. What stays on your device (and optional Local PVP)</h2>
+        <p>The game stores progress and preferences only in the app’s private storage on your device. Save files do not leave the device through the app. They may include:</p>
         <ul>
           <li>game settings (for example sound and music, difficulty, turn timer, and similar options)</li>
           <li>local player profiles, including a short display name and avatar you choose (up to six profiles)</li>
           <li>on-device game statistics and a match log (for example wins, favourite characters, and recent match results)</li>
           <li>an optional statistics file you can export, which is also written only to the app’s storage on your device</li>
         </ul>
-        <p>A display name is optional in the sense that you choose what to type. Please do not enter information you would not want stored on the device. These names and stats stay on the device and are not sent to us.</p>
+        <p>A display name is optional in the sense that you choose what to type. Please do not enter personal information you would not want stored on the device or visible to another player on your local network. These names and stats are not sent to us.</p>
+        <p><strong>Optional Local PVP (same Wi-Fi or phone hotspot):</strong> If you choose to host or join a Local PVP match, the Host device listens on local TCP port <code>47810</code> and broadcasts a local UDP discovery beacon on port <code>47811</code> containing the chosen display name, game version, local port, and a short join code so nearby devices on the same network can find the match. The Guest device connects directly to the Host over that local Wi-Fi network or phone hotspot to sync match state. This traffic stays on your local network, is used only in real time to run the match, and is never sent to Neutro B, any cloud server, or the wider internet.</p>
 
         <h2>4. Permissions</h2>
-        <p>The current Google Play release of Ozzie Battler does not declare any Android permissions, including the INTERNET permission. The game cannot open a network connection to send or receive data.</p>
+        <p>To support optional Local PVP over the same Wi-Fi network or phone hotspot, Ozzie Battler declares four Android network permissions: <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, and <code>CHANGE_WIFI_MULTICAST_STATE</code>.</p>
+        <p>These permissions are used solely to discover and connect to another device on the same local network for Local PVP. The app does not use them to contact internet servers, run analytics, serve ads, or track you. It does not request location, Bluetooth, contacts, camera, or microphone permissions.</p>
         <p>The app is also set so that Android’s automatic backup does not copy its files to cloud backup.</p>
 
         <h2>5. Third parties, including Google Play</h2>
@@ -76,7 +78,7 @@
         <p>If you email us, we will use your email address and the content of your message only to reply and to keep a record of the enquiry.</p>
 
         <h2>6. Children</h2>
-        <p>Ozzie Battler may be played by children. The app does not collect personal information from anyone, including children. It does not have social features, accounts, advertisements, or online play.</p>
+        <p>Ozzie Battler may be played by children. The app does not collect personal information from anyone, including children. It does not have accounts, advertisements, in-game chat, or internet multiplayer. Optional Local PVP works only between devices on the same local Wi-Fi network or phone hotspot, and players should avoid putting real names or personal details in their display name.</p>
         <p>A parent or guardian can remove local game data by uninstalling the app or by clearing the app’s storage in Android settings. Individual local profiles can also be deleted inside the game.</p>
         <p>The answers given in Google Play about the app’s target audience and any Play Families declarations must match this description. Those answers are set separately in Google Play Console.</p>
 
@@ -92,11 +94,11 @@
         <p>Email you send us is kept only for as long as it is needed to respond and to maintain a simple record of the enquiry.</p>
 
         <h2>8. Security</h2>
-        <p>The app has no internet permission, so it does not transmit your game data over the internet. Local files are kept in the app’s private storage on your device.</p>
-        <p>No device or method of storage is perfectly secure. We recommend that you use a screen lock on your device.</p>
+        <p>Local files are kept in the app’s private storage on your device, and the app does not transmit your game data to Neutro B or any internet server. During optional Local PVP, match data and the local discovery beacon travel only over your local Wi-Fi network or phone hotspot.</p>
+        <p>No device or network is perfectly secure. Because local network traffic is only as private as the network you join, we recommend using Local PVP only on a trusted Wi-Fi network or personal hotspot, and using a screen lock on your device.</p>
 
         <h2>9. Changes</h2>
-        <p>If this policy changes, we will update this page and the “Last updated” date. If we later add online features, advertisements, in-app purchases, accounts, or any practice that collects personal information, we will update this policy before that version is released, and we will review the Google Play Data safety form at the same time.</p>
+        <p>If this policy changes, we will update this page and the “Last updated” date. If we later add internet online features, advertisements, in-app purchases, accounts, or any practice that collects personal information, we will update this policy before that version is released, and we will review the Google Play Data safety form at the same time.</p>
 
         <h2>10. Contact</h2>
         <p>Questions about this policy or about Ozzie Battler can be sent to:</p>
